@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>André Cardoso | Links</title>
+
+  <!-- Fonte moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #fff;
+    }
+
+    .container {
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    .profile {
+      margin-bottom: 30px;
+    }
+
+    .profile img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 14px;
+      color: #cbd5f5;
+      margin-top: 5px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .link-btn {
+      text-decoration: none;
+      color: white;
+      padding: 14px;
+      border-radius: 12px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    .link-btn:hover {
+      background: #38bdf8;
+      color: #0f172a;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <div class="profile">
+      <!-- Você pode trocar a imagem -->
+      <img src="https://via.placeholder.com/100" alt="Foto de André">
+      <h1>André Cardoso</h1>
+      <p>Estudante de ADS • Robótica • Full Stack JavaScript</p>
+    </div>
+
+    <div class="links">
+      <a href="https://github.com" target="_blank" class="link-btn">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" class="link-btn">LinkedIn</a>
+      <a href="https://instagram.com" target="_blank" class="link-btn">Instagram</a>
+    </div>
+
+    <footer>
+      © 2026 • Desenvolvido por André
+    </footer>
+
+  </div>
+
+</body>
+</html>
